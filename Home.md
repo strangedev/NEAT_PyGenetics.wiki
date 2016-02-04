@@ -1,7 +1,7 @@
 General flow:
 
 # Repeat:
- ## Choose one:
+## Choose one:
  - Manipulate
  - Cluster
  - Discard Genome(s)
