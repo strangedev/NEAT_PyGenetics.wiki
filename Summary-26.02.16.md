@@ -15,8 +15,7 @@ Clustering should clear the cache, since clustering overwrites all active genome
 
 ### ClusterRepository
 We need to store information about clusters. Namely their `shared_fitness` and their `population_size`.  
-Both are calculated during clustering and are fixed.  
-Clusters are
+Both are calculated during clustering and are fixed.
 
 ### Parameter list for Decision Maker
 * Global population size
