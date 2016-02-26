@@ -1,4 +1,4 @@
 [[Home]]  
 [[Program Flow]]  
 [[Discussion Summaries]]  
-[[Repositories]]  
+[[Class Documentation]]  
