@@ -45,3 +45,4 @@ for genome in genomes:
     else:  
       clusters.add(Cluster(Genome))  # open new cluster with genome as its representant
 ```
+regarding delta: for the moment we use the function from the paper, later maybe a comparison of the genes plus quadratic distance of weights
