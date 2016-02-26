@@ -40,7 +40,7 @@ define function delta, that calculates distance between genomes.
 ```python
 for genome in genomes:
   for cluster in clusters:
-    if delta(genome, cluster.representant) > threshhold:  # (the threshhold is configurable in clustering_parameters)  
+    if delta(genome, cluster.representant) < threshhold:  # (the threshhold is configurable in clustering_parameters)  
       cluster.add(Genome)  
     else:  
       clusters.add(Cluster(Genome))  # open new cluster with genome as its representant
