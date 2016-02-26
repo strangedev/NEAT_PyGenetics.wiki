@@ -7,6 +7,7 @@
 * Parameter list for Decision Maker
 * Parameter list for Genome Selector
 * Idea how to collect information about cluster history
+* Clustering Algorithm
 * Concept for "Bachelor Arbeit" (lol)
 
 ### Caching in Repositories
@@ -32,3 +33,15 @@ Solutions:
 ** Enormous lookup time for all genomes in a cluster
 * Create additional collection for time-cluster data
 ** fast, just some additional storing by the way
+
+### Clustering Algorithm
+most simple approach:  
+define function delta, that calculates distance between genomes.  
+```python
+for genome in genomes:
+  for cluster in clusters:
+    if delta(genome, cluster.representant) > threshhold:  # (the threshhold is configurable in clustering_parameters)  
+      cluster.add(Genome)  
+    else:  
+      clusters.add(Cluster(Genome))  # open new cluster with genome as its representant
+```
