@@ -1,4 +1,4 @@
-## AnalysisResult
+## Description
 
 > Object used to store results of graph analysis.
 
