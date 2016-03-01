@@ -30,12 +30,12 @@ This is used to determine which nodes to fire first while computing.
 ### cycle_edges
 Type: `Dict[int, List[int]]`
 
-Similar to edges, but contains only edges which close a cycle.
+Similar to `edges`, but contains only edges which close a cycle.
 
 ### topologically_sorted_cycle_nodes
 Type: `List[int]`
 
-Similar to topologically_sorted_nodes, but contains only nodes which close a cycle.
+Similar to `topologically_sorted_nodes`, but contains only nodes which close a cycle.
 
 ### cycle_nodes (property)
 Type: `Set[int]`
@@ -51,4 +51,4 @@ Resets the data structure to it's initial state.
 ### \__eq\__(obj)
 
 Comparison function.
-Allows for direct comparison of two AnalysisResult objects via the == operator.
+Allows for direct comparison of two AnalysisResult objects via the `==` operator.
