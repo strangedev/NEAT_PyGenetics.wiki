@@ -7,3 +7,5 @@ We are currently working purely with python with mongodb and pymongo for data st
 If you are interested in participating, contact us under  
 strange.dev@gmail.com  
 yeldiR@web.de
+
+We'd also like to thank people in our [[Acknowledgements]].
