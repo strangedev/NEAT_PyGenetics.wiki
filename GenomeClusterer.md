@@ -15,4 +15,57 @@
 
 ## Members
 
+### genome\_repository
+Type: [[GenomeRepository]]
+
+A reference to the used GenomeRepository.
+Used to update and access genome information from the database.
+
+### cluster\_repository
+Type: [[ClusterRepository]]
+
+A reference to the used ClusterRepository.
+Used to update and access cluster information from the database.
+
+### clustering\_parameters
+Type: `Dict[str, object]`
+
+A dictionary of parameters, loaded from [[clustering.conf]].
+
 ## Functions
+
+### TODO: cluster\_genome(genome)
+
+### calculate\_delta(genome\_one, genome\_two)
+Parameters: `genome_one:` [[StorageGenome]], `genome_two:` StorageGenome]]
+
+Returns: `float`
+
+Calculates the [[Delta Function]] for two given genomes.
+
+### calculate\_excess\_disjoint\_count(smaller\_genome\_gene\_ids, bigger\_genome\_gene\_ids, differing\_genes)
+Parameters: `smaller_genome_gene_ids: List[int], bigger_genome_gene_ids: List[int], differing_genes: List[int]`
+
+Returns: `Tuple[int, int]`
+
+Calculates the number of excess and disjoint genes for two given genomes.
+Takes the list of differing gene ids as Parameter, because the list of differing genes is needed for other
+functions as well and is calculated only once by `calculate_delta()`.
+
+### calculate\_w\_bar(genome\_one, genome\_two, matching\_genes)
+Parameters: `genome_one:` [[StorageGenome]], `genome_two:` [[StorageGenome]], `matching_genes: List[int]` 
+
+Returns: `float`
+
+Calculates Wbar for two given genomes.
+Takes the list of matching genomes as parameter, because it's easily constructable from the list
+of differing genes and is only calculated once by `calculate_delta()`
+
+### calculate\_cluster\_fitness(cluster\_id)
+Parameters: `cluster_id: int`
+
+Returns: `float`
+
+Calculates the [[Shared Fitness]] for a given cluster.
+
+### _TODO:_ calculate\_cluster\_offspring(cluster\_id)
