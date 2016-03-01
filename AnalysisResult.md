@@ -46,9 +46,17 @@ A subset of all nodes in the graph. Contains all nodes which close a cycle.
 
 ### clear()
 
+Parameters: _no parameters_
+
+Returns: `None`
+
 Resets the data structure to it's initial state.
 
 ### \__eq\__(obj)
+
+Parameters: `obj: AnalysisResult`
+
+Returns: `bool`
 
 Comparison function.
 Allows for direct comparison of two AnalysisResult objects via the `==` operator.
