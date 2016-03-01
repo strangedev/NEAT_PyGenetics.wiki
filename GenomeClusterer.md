@@ -13,6 +13,8 @@
 
 > This class is parameterized by [[clustering.conf]].
 
+> GenomeClusterer is part of the [[Clustering Strategy]].
+
 ## Members
 
 ### genome\_repository
