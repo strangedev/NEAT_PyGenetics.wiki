@@ -1,4 +1,4 @@
-## ProbabilisticTools
+> ProbabilisticTools is a module that provides methods for handling pseudo-random drawings and related things.
 
 ## Functions
 
